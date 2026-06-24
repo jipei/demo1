@@ -1,0 +1,76 @@
+{
+  "rootHash": "ca9a960d5697ba22916cdb59a6bd96d69f3338b839b5cf8c16d40ffbee5067a7",
+  "timestamp": 1782263654108,
+  "fileCount": 4,
+  "files": [
+    {
+      "path": "src\\main\\java\\org\\example\\GamePanel.java",
+      "hash": "eb65a6edbad346a287c7571c3535ea1213b693832a90068b5d60c428817e1a1a",
+      "size": 5297,
+      "modified": 1782199444877.9365
+    },
+    {
+      "path": "src\\main\\java\\org\\example\\Main.java",
+      "hash": "05576812ea0a0b03d65bbfcc51f04be2b71726848a1690d305fe402b45a2cb14",
+      "size": 125,
+      "modified": 1782199472050.671
+    },
+    {
+      "path": "src\\main\\java\\org\\example\\SnakeGame.java",
+      "hash": "063ac154a38d4f64271a2fe68a327d2f049ac9b095d2ba26aeb2f775c1885ee7",
+      "size": 538,
+      "modified": 1782199361565.317
+    },
+    {
+      "path": "src\\test\\java\\org\\example\\GamePanelTest.java",
+      "hash": "2e7922320dc928a159552e4c7bfb55abb95f199beaba7c1142c62e9a71f53499",
+      "size": 36422,
+      "modified": 1782201323271.7744
+    }
+  ],
+  "tree": {
+    "hash": "ca9a960d5697ba22916cdb59a6bd96d69f3338b839b5cf8c16d40ffbee5067a7",
+    "left": {
+      "hash": "1133f1982c17c0fd61a80b6fb4bb5eee6386221e878eb10a9f5a536c6a73a2ed",
+      "left": {
+        "hash": "eb65a6edbad346a287c7571c3535ea1213b693832a90068b5d60c428817e1a1a",
+        "file": {
+          "path": "src\\main\\java\\org\\example\\GamePanel.java",
+          "hash": "eb65a6edbad346a287c7571c3535ea1213b693832a90068b5d60c428817e1a1a",
+          "size": 5297,
+          "modified": 1782199444877.9365
+        }
+      },
+      "right": {
+        "hash": "05576812ea0a0b03d65bbfcc51f04be2b71726848a1690d305fe402b45a2cb14",
+        "file": {
+          "path": "src\\main\\java\\org\\example\\Main.java",
+          "hash": "05576812ea0a0b03d65bbfcc51f04be2b71726848a1690d305fe402b45a2cb14",
+          "size": 125,
+          "modified": 1782199472050.671
+        }
+      }
+    },
+    "right": {
+      "hash": "fd85ed6c6478d747f8a6c9dadedd0df60940fab42bd249195c5116b1bf735454",
+      "left": {
+        "hash": "063ac154a38d4f64271a2fe68a327d2f049ac9b095d2ba26aeb2f775c1885ee7",
+        "file": {
+          "path": "src\\main\\java\\org\\example\\SnakeGame.java",
+          "hash": "063ac154a38d4f64271a2fe68a327d2f049ac9b095d2ba26aeb2f775c1885ee7",
+          "size": 538,
+          "modified": 1782199361565.317
+        }
+      },
+      "right": {
+        "hash": "2e7922320dc928a159552e4c7bfb55abb95f199beaba7c1142c62e9a71f53499",
+        "file": {
+          "path": "src\\test\\java\\org\\example\\GamePanelTest.java",
+          "hash": "2e7922320dc928a159552e4c7bfb55abb95f199beaba7c1142c62e9a71f53499",
+          "size": 36422,
+          "modified": 1782201323271.7744
+        }
+      }
+    }
+  }
+}
